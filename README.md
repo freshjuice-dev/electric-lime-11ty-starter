@@ -24,8 +24,8 @@ A vibrant, fast, and accessible starter theme for building static websites with 
 
 ### Prerequisites
 
-- Node.js 24 or higher (see `.nvmrc`)
-- npm
+- Node.js 24 LTS, version 24.15.0 or newer in the 24.x line (see `.nvmrc`)
+- npm 10 or newer
 
 ### Installation
 
