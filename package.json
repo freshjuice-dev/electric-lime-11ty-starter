@@ -52,29 +52,34 @@
     "format": "prettier --write ."
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-img": "^7.1.1",
-    "@alpinejs/collapse": "^3.17.5",
-    "@alpinejs/intersect": "^3.17.5",
+    "@alpinejs/collapse": "^3.17.6",
+    "@alpinejs/intersect": "^3.17.6",
     "@tailwindcss/cli": "^4.3.5",
     "@types/markdown-it": "^14.2.0",
     "@zachleat/table-saw": "^1.1.1",
-    "alpinejs": "^3.17.5",
-    "eleventy-plugin-phosphoricons": "^2.1.0",
-    "eleventy-plugin-speculation-rules": "^2.1.0",
+    "alpinejs": "^3.17.6",
+    "eleventy-plugin-phosphoricons": "^2.2.0",
+    "eleventy-plugin-speculation-rules": "^2.2.0",
     "esbuild": "^0.28.2",
-    "eslint": "^10.15.0",
+    "eslint": "^10.17.0",
     "html-minifier-terser": "^7.2.0",
     "linkedom": "^0.18.15",
-    "lite-youtube-embed": "^0.3.4",
+    "lite-youtube-embed": "^0.3.5",
     "npm-run-all": "^4.1.5",
     "pagefind": "^1.6.0",
-    "prettier": "^3.10.1",
-    "rimraf": "^6.1.4",
-    "shiki": "^4.6.0",
+    "prettier": "^3.10.3",
+    "rimraf": "^6.1.6",
+    "shiki": "^4.8.2",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.162.0",
+    "wrangler": "^4.177.0",
     "yaml": "^2.9.1"
+  },
+  "overrides": {
+    "linkedom": {
+      "htmlparser2": "^11.0.0"
+    }
   },
   "engines": {
     "node": ">=24.0.0"
