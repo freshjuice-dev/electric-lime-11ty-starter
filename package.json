@@ -64,7 +64,7 @@
     "eleventy-plugin-speculation-rules": "^2.2.0",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
-    "html-minifier-terser": "^7.2.0",
+    "html-minifier-terser": "^8.0.0",
     "linkedom": "^0.18.15",
     "lite-youtube-embed": "^0.3.5",
     "npm-run-all2": "9.1.0",
@@ -78,7 +78,7 @@
   },
   "overrides": {
     "linkedom": {
-      "htmlparser2": "^11.0.0"
+      "htmlparser2": "^12.0.0"
     }
   },
   "engines": {
